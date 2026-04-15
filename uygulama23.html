@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kardeşler Apartmanı</title>
+    <style type="text/css">
+        .apartman {
+            width: 350px;
+            height: auto;
+            /*kestıremıyosak auto verırız height'e,dıger divlerin yukseklıklerı belırleyecek*/
+            margin: 70px auto;
+        }
+
+        .baca {
+            width: 25px;
+            height: 50px;
+            background: #960;
+            margin: 0 0 0 250px;
+        }
+
+        .cati {
+            width: 250px;
+            height: 250px;
+            background: #930;
+            transform: rotate(45deg);
+            margin: -50px 0 0 50px;
+            /*-50:ustten -50 bosluk yanı çatı üste gıdecek alta degıl.*/
+            position: relative;
+            z-index: 1;
+            /*catının kare oldugu ıcın normalde,ucgen gorunsun dıye 45 derece cevırdık.Sımdı de catının,apartmanın
+            altında kalması lazım renk farklılıgından onde gorunuyor yoksa.O yuzden catı ve govdeye z-index veririz.Bırı buyuk bırı
+            kucuk olur.Bırbırının ustune gelen dıvlerımız varsa hangısının üstte olacagını z-index belırler.z-index kımın fazlaysa o ustte
+            gorunur.Ama z-index'i kullanabılmemız ıcın divlerimizin gorecelı hareket etmesı gerekıyor yanı position:relatıve ozellıgıne
+            sahıp olmaları gerekıyor z-indexten once veya position:absolute de olur ama dıkkat edılmelı onda,kullanmak onerılmedi.*/
+        }
+
+        .govde {
+            width: 330px;
+            height: 470px;
+            background: #0cf;
+            margin: -125px 0 0 0;
+            position: relative;
+            z-index: 2;
+            padding: 30px 0 0 20px;
+        }
+
+        .pencere1 {
+            width: 58px;
+            height: 58px;
+            background: #ff9;
+            border: 1px solid #000;
+            float: left;
+            margin: 0 0 65px 0;
+        }
+
+        .pencere2 {
+            width: 58px;
+            height: 58px;
+            background: #ff9;
+            border: 1px solid #000;
+            float: left;
+            margin: 0 0 65px 65px;
+        }
+
+        .pencere3 {
+            width: 58px;
+            height: 58px;
+            background: #ff9;
+            border: 1px solid #000;
+            float: left;
+            margin: 0 0 65px 65px;
+        }
+
+        .solperde {
+            width: 23px;
+            height: 56px;
+            background: #fff;
+            border-radius: 0 0 20px 0;
+            border-right: 1px solid #000;
+            /*sol perdenin sadece sağ ve altına kenarlık cızmek ıcın bunları kulandık.*/
+            border-bottom: 1px solid #000;
+            float: left;
+        }
+
+        .sagperde {
+            width: 23px;
+            height: 56px;
+            background: #fff;
+            border-radius: 0 0 0 20px;
+            transform: rotate(180);
+            border-left: 1px solid #000;
+            border-bottom: 1px solid #000;
+            margin: 0 0 0 10px;
+            float: left;
+        }
+
+        .kapivetabela {
+            width: 90px;
+            height: 152px;
+            float: left;
+            margin: -54px 0 0 50px;
+            /*ustundekı pencereden kalan marginden dolayı dıv cok asagıdaydı,uste aldık onu hemen yukarıda*/
+        }
+
+        .tabela {
+            width: 88px;
+            height: 21px;
+            background: #fff;
+            border: 1px solid #000;
+            font: bold 11px tahoma;
+            text-align: center;
+            padding: 4px 0 0 0;
+        }
+
+        .kapi {
+            width: 86px;
+            height: 118px;
+            background: #330;
+            border-left: 1px solid #000;
+            border-top: 1px solid #000;
+            border-right: 1px solid #000;
+            margin: 5px 0 0 0;
+
+        }
+
+        .kapikolu {
+            width: 15px;
+            height: 3px;
+            background: #000;
+            margin: 50px 0 0 15px;
+        }
+
+        .pencere4 {
+
+            /*en alttakı ıkı pencerenın boslukları uymadı ve fazla geldı projeye soldakınınkı.O yuzden onlar ıcın ayrı pencere css yaptık.*/
+            width: 58px;
+            height: 58px;
+            background: #ff9;
+            border: 1px solid #000;
+            float: left;
+
+        }
+
+        .pencere5 {
+            width: 58px;
+            height: 58px;
+            background: #ff9;
+            border: 1px solid #000;
+            float: left;
+            margin: 0 0 0 50px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="apartman">
+        <div class="baca"></div>
+        <div class="cati"></div>
+        <div class="govde"> <!--pencereler gövdenin içinde olmalı!-->
+            <div class="pencere1">
+                <div class="solperde"></div>
+                <div class="sagperde"></div>
+            </div>
+            <div class="pencere2">
+                <div class="solperde"></div>
+                <div class="sagperde"></div>
+            </div>
+            <div class="pencere3">
+                <div class="solperde"></div>
+                <div class="sagperde"></div>
+            </div>
+            <div class="pencere1">
+                <div class="solperde"></div>
+                <div class="sagperde"></div>
+            </div>
+            <div class="pencere2">
+                <div class="solperde"></div>
+                <div class="sagperde"></div>
+            </div>
+            <div class="pencere3">
+                <div class="solperde"></div>
+                <div class="sagperde"></div>
+            </div>
+            <div class="pencere1">
+                <div class="solperde"></div>
+                <div class="sagperde"></div>
+            </div>
+            <div class="pencere2">
+                <div class="solperde"></div>
+                <div class="sagperde"></div>
+            </div>
+            <div class="pencere3">
+                <div class="solperde"></div>
+                <div class="sagperde"></div>
+            </div>
+            <div class="pencere4">
+                <div class="solperde"></div>
+                <div class="sagperde"></div>
+            </div>
+            <div class="kapivetabela">
+                <div class="tabela">Kardeşler Apt.</div>
+                <div class="kapi">
+                    <div class="kapikolu"></div>
+                </div>
+            </div>
+            <div class="pencere5">
+                <div class="solperde"></div>
+                <div class="sagperde"></div>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

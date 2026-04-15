@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>20.Sayfam</title>
+</head>
+
+<body>
+        <!--asagıdakı dıv:300+300+20+5+5+5+5(kutular+kenarlıklar+bosluk) seklınde hesaplanmalı,saran dıv cunku,height de bu sekılde hesaplandı-->
+        <div style="width:640px; height:640px;margin:0 auto ">
+                <div style="width:300px;height:170px;background:rgb(87, 5, 155);border: 5px solid #000;color:burlywood;
+font:bold 14px tahoma;text-align:center;padding:130px 0 0 0;float:left;margin:0 0 20px 0">1.Kutu</div>
+
+                <div style="width:300px;height:170px;background:rgb(155, 5, 115);border: 5px solid #000;color:burlywood;
+font:bold 14px tahoma;text-align:center;padding:130px 0 0 0;float:left;margin:0 0 0 20px">2.Kutu</div>
+
+                <div style="width:300px;height:170px;background:rgb(17, 117, 124);border: 5px solid #000;color:burlywood;
+font:bold 14px tahoma;text-align:center;padding:130px 0 0 0;clear:both">3.Kutu</div>
+                <!--Normalde bır sey belırtmezsek div ılecolusturulan kutular alt alta gelır.Float(sayfada bulunan nesenlerı kaydırmak ıcın kullanılır) ile kaydırabılırız yanına vs.
+Burada 2.kutu 1.kutunun soluna gelsın ıstıyorsak her ıkısınde de float:left demelıyız,sadece 2.kutuda dersek kaydırma olmaz!Bu sayede sol tarafa dogru hızalı,sıralı ve yanyana olurlar.
+Sayfanın sol tarafında yanyana sıralı olsun ıstıyorsak float:right demelıyız ıkısınde de
+3.kutunun dıger ıkısınden asagıda kalmasını ıstıyorsan float:left'i ona yazmaman gerek ama dıgerlerının float:leftınden olumsuz etkılenıp 1.ıle ustuste bınıyor,yani alta gel-
+mesini bekledıgın seyler float:leftten olumsuz etkılenır burada
+Bunu önlemek ıcın clear:both(her iki taraftan da kaydırmaları sıler) dersek dıgerlerının float:leftınden olumsuz etkılenmeyıp 1.kutunun altına gelır,clearden sonra margın ıslemıyor.Ama 3kutuyu
+kapsayan dıvde yanda yer olmazsa clear:both'a gerek kalmaz,direkta 1.kutunun altına ıner float:left yazmadan.
+-->
+                <!--Eğer bu 3 divi birden aynı hızayı koruyacak sekılde sayfanın ortasına getırmek istiyorsak bu 3 dıvı bır dıv
+ıcıne alıp onu ortaya getırınce olur.3.kutuyu buyuk dıvde yeterlı bosluk yoksa 2.kutunun yanına alamayız,varsa alabılırız-->
+
+        </div>
+</body>
+</>

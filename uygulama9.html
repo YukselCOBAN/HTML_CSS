@@ -1,0 +1,73 @@
+<html>
+
+<head>
+    <title>Tablolar</title>
+</head>
+
+<body>
+    <table border="1" width="200" bgcolor="#00f321">
+        <!--border:kalınlık,width/hucre olur her bırının genıslıgı,tr:satır olustu hucre henuz olusmadı,hucre olussun dıye td acıp kapatılır ıcınde.-->
+        <tr>
+            <td height="25" align="center">
+                <font color="ffffff">1</font>
+            </td> <!--diğer hucreler de kendını 25px olarak ayarlar!align ="center" yazmazsak 1 rakamı solda olur.-->
+            <td align="center">2 </td>
+            <td align="right">3</td>
+        </tr>
+        <tr>
+            <td> </td>
+            <td height="25"> </td>
+            <td> </td>
+        </tr>
+        <tr>
+            <td> </td>
+            <td> </td>
+            <td height="25"> </td>
+        </tr>
+    </table>
+    <br /> <br /> <br /> <br />
+
+    <font color="ffffff" bgcolor="red">
+        <table border="1" width="200">
+            <!--tableyı font etıketının arasına aldıgında maalesef fonntta yazdıgın renkler vs. gecmıyor tabloya,o yuzden her bırını ayrı ayrı dusunmek zorundayız usttekı gıbı her hucreyle tek tek ugrasacagız..-->
+            <tr>
+                <td height="25" colspan="3"> </td>
+                <!--yanyana olan hucrelerı bırlestırır colspan,dıgerlerının kaldırılması lazım-->
+            </tr>
+            <tr>
+                <td height="25">1</td>
+                <td>2 </td>
+                <td align="center">3 </td>
+            </tr>
+            <tr>
+                <td> </td>
+                <td height="25"> </td>
+                <td> </td>
+            </tr>
+        </table>
+    </font>
+    <br /> <br /> <br /> <br />
+
+    <table border="1" width="200">
+        <tr>
+            <td rowspan="3" bgcolor="ffff00">1</td>
+            <!--alt alta olanları bırlestırır,dıgerlerının kaldırılması lazım,bir de heıght burada verılmemelı!satırdakı dıger hucrelerde verılmelı!!!-->
+            <td height="25" bgcolor="f32400">2</td>
+            <td bgcolor="112400">
+                <font color="ffffff">3</font>
+            </td>
+        </tr>
+        <tr>
+            <td height="25" bgcolor="00ff70">4</td>
+            <td bgcolor="002400">
+                <font color="ffffff">5</font>
+            </td>
+        </tr>
+        <tr>
+            <td height="25" bgcolor="442410">6</td>
+            <td bgcolor="332400">7</td>
+        </tr>
+    </table>
+</body>
+
+</html>

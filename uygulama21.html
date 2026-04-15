@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<html>
+<html charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>21.Sayfam</title>
+<!--css'in 2.kullanım yolu:Sınıf seçicisi kullanarak css uygulatma.CSS ıfadelerının basına . konularak kullanılır.Etıketlere ıse aşagıda class parametresı verıp aynı class ısmını yazmalısın.Nokta->class anlamında.
+    body'de ıse nokta yok cunku o zaten var olan bır etıket,bızım yazdıgımız css ıfadelerıne mudahale edeceksek . koymalıyız.Ama body etıketı ıcın de bır sınıf secıcı uygulayıp etıket ıcınde class parametresıne verırsek o da işler ama gerek yok.-->
+<style type="text/css">
+    body {
+        background: #00ff09;
+    }
+
+    .kutu {
+        width: 300px;
+        height: 300px;
+        background: #fdf635;
+        margin: 40px auto 0 auto;
+        box-shadow: 8px 5px 4px #000000, -8px -5px 4px #01cf0c;
+        border-radius: 10px 20px 30px 40px;
+    }
+
+    .kutu2 {
+        width: 300px;
+        height: 300px;
+        background: #18479f;
+        margin: 40px auto 0 auto;
+        box-shadow: 8px 5px 4px #000000, -8px -5px 4px #611d8e;
+        border-radius: 150px;
+    }
+
+    .kutu3 {
+        width: 300px;
+        height: 300px;
+        background: #fd3535;
+        margin: 40px auto 0 auto;
+        box-shadow: 8px 5px 4px #000000, -8px -5px 4px #cf018a;
+        border-radius: 10px 40px;
+    }
+
+    .kutu4 {
+        width: 300px;
+        height: 300px;
+        background: #09d5d5;
+        margin: 40px auto 0 auto;
+        box-shadow: 8px 5px 4px #000000, -8px -5px 4px #3c06ec;
+        border-radius: 10px 40px;
+        transform: rotate(15deg);
+    }
+
+    h1 {
+        font: bold 24px tahoma;
+        color: #fff
+    }
+
+    .yazi {
+        font: italic 18px arial;
+        color: #000
+    }
+</style>
+</>
+
+</html>
+
+<body>
+    <!--Burada kullanılabılen bgcolor="#00ff09" ıfadesı css değil bu,etıketın parametrelerınden bırı,zaten background degıl bgcolor.Bu sekılde de body'nın arka plan rengı degısıyor:-->
+    <div class="kutu"></div>
+    <!--box-shadow:kutulara golge vermekte kullanılır,4 hanelı.son hanede renk belırtılır.1.hane:sagdan golgenın kalınlıgını,2.hane:alttan,3.hane:golgenın yogunlugu,saydamlıgını ıfade eder,son deger golge rengını belırtır
+normalde.Ama sol ve ustten golge ıcın sırayla saga ve alta -'li parametre vermelıyız.Eger 4 taraftan da golge ıstıyorsak, ıle ayırıp yıne box shadow parametresı yazarız,bırı sol alt dıgerı sag ust ıcın olacak sekılde. -->
+    <!--border-radius:kutu koselerını yuvarlatmakta kullanılır.4 haneli saat yonunde sol ust kosesınden baslayarak.Her koseden aynı yuvarlatmak ıstıyorsan tek hanelı yazman yeterlı,tam daire ıcın karenın bır kenar uzunlugunun yarısı kadar vermen lazım border radıusa
+-->
+    <div class="kutu2"></div>
+
+    <div class="kutu3"></div> <!--1.ve3.koselerde 10px,2.ve4.koselerde 40px yuvarlatma olur-->
+
+    <div class="kutu4"></div> <!--transform:rorate->nesnelerı verılen açıyla saat yonunde döndürmekte kullanılır.deg:derece-degree.
+Ikı ya da 3 boyutlu gorunusler ıcın de trafnform kullanılır.-->
+    <!--CSS'in 1.kullanımı bu sekılde style parametresı seklındeydı.Ikıncı kullanımı ise head etıketı arasında kullanmaktır style'yi.1.yol cok kulllanılmaz.-->
+
+    <h1>BAŞLIK 1</h1>
+    <!--headde verılev css'ten dolayı h1 lerın hepsı etkılenır,class secıcıye gerek yok ama yapılabılır etıket ıcın de.Eger ıkı h1 de farklı ozellıkte olsun ıstıyorsan ona uygun class verebılırsın css'te.Etkılenmesını ıstemedıgını ayırırsın class secıcı css'le ona ozel css vererek -->
+    <h1>BAŞLIK 2</><br />
+        <h1 class="yazi">BAŞLIK 3</h1>
+</body>
+
+</html>

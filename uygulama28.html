@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <html charset="UTF-8">
+    <meta name="viewport" content="width=
+    , initial-scale=1.0">
+    <title>Yeşil Türbe</title>
+    <style type="text/css">
+        .yesilturbe {
+            width: 460px;
+            height: auto;
+            /*hesap yapmak ıstemedıgımız ıcın auto verdık yukseklıgı*/
+            margin: 50px auto 0 auto;
+        }
+
+        .alem {
+            width: 20px;
+            height: 20px;
+            background: #999;
+            border-radius: 10px;
+            margin: 0 auto;
+        }
+
+        .alemichilal {
+            width: 18px;
+            height: 18px;
+            background: #fff;
+            border-radius: 9px;
+            margin: -22px auto 0 auto;
+        }
+
+        .alemcizgi {
+            width: 2px;
+            height: 10px;
+            background: #999;
+            margin: 0 auto;
+        }
+
+        .kubbe {
+            /*kareyı border radıus'la tam daıre yapıp yarısını arkaya gızleyecegız dikdortgen yapsaydık border radius ıle tam daıre olmazdı!*/
+            width: 390px;
+            height: 390px;
+            background: #ccc;
+            border: 1px solid #999;
+            margin: 0 auto;
+            border-radius: 195px;
+        }
+
+        .kubbealti {
+            width: 410px;
+            height: 70px;
+            background: #eee;
+            margin: -260px auto 0 auto;
+            border-left: 1px solid #999;
+            border-top: 1px solid #999;
+            border-right: 1px solid #999;
+        }
+
+        .turbeorta {
+            width: 440px;
+            height: 60px;
+            background: #2a85b2;
+            margin: 0 auto;
+            border-left: 1px solid #999;
+            border-top: 1px solid #999;
+            border-right: 1px solid #999;
+            padding: 60px 0 0 0;
+            /*grikemer için padding verdik(yukseklıkten dustuk),grikemer'de margin de verebilirdik bize kalmış.Ama ust uste gecmıs yapılarda padding daha ıyı gıbı*/
+        }
+
+        .turbealt {
+            width: 440px;
+            height: 320px;
+            background: #ccc;
+            margin: 0 auto;
+            /*margin:0 auto'ya ıhtıyacımız var cunku turbenın genıslıgı 460px*/
+            border-left: 1px solid #999;
+            border-right: 1px solid #999;
+            padding: 20px 0 0 0;
+            /*turbealticgri için padding*/
+        }
+
+        .turbeenalt {
+            width: 458px;
+            /*yanlardan da birer px border oldugu ıcın 460-2 yaptık türbe genıslıgıne tam sıgsın dıye.Turbenin
+            genıslıgını de degıstırebılırdık bunun yerıne.*/
+            height: 50px;
+            background: #eee;
+            border: 1px solid #999;
+        }
+
+        .pencereler {
+            width: 30px;
+            height: 40px;
+            background: #fff;
+            border-left: 1px solid #999;
+            border-top: 1px solid #999;
+            border-right: 1px solid #999;
+            margin: 29px 0 0 80px;
+            float: left;
+        }
+
+        .grikemer {
+            width: 200px;
+            height: 180px;
+            background: #ccc;
+            border-radius: 100px;
+            /*once tam daıre yapıp uygun yere yerlestırerek ıstedıgımız goruntuyu elde etmeye calısacagız,yarım daıreyı bukerek yapmak zor,o yuzden kare sectık baslangıcı da*/
+            margin: 0 auto;
+            padding: 20px 0 0 0;
+            /*mavi kemerin yerı ıcın paddıng*/
+        }
+
+        .mavikemer {
+            width: 150px;
+            height: 150px;
+            background: #2a85b2;
+            border-radius: 75px;
+            margin: 0 auto;
+            /*once tam daıre yapıp uygun yere yerlestırerek ıstedıgımız goruntuyu elde etmeye calısacagız,yarım daıreyı bukerek yapmak zor,o yuzden kare sectık baslangıcı da*/
+        }
+
+        .turbealticgri {
+            width: 340px;
+            height: 310px;
+            background: #ddd;
+            border-left: 1px solid #999;
+            border-top: 1px solid #999;
+            border-right: 1px solid #999;
+            border-radius: 5px 5px 0 0;
+            margin: 0 auto;
+            padding: 10px 0 0 0;
+        }
+
+        .turbealticmavi {
+            width: 320px;
+            height: 250px;
+            background: #2a85b2;
+            margin: 0 auto;
+            padding: 60px 0 0 0;
+            border: 1px solid #999;
+        }
+
+        .kapiust {
+            width: 120px;
+            height: 120px;
+            background: #aaa;
+            border-radius: 60px;
+            margin: 0 auto;
+            border: 1px solid #999;
+        }
+
+        .kapi {
+            width: 120px;
+            height: 200px;
+            background: #ccc;
+            margin: -63px auto 0 auto;
+            border-left: 1px solid #999;
+            border-right: 1px solid #999;
+            border-top: 1px solid #999;
+        }
+
+        .solkapi {
+            width: 60px;
+            height: 200px;
+            border-right: 1px solid #999;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="yesilturbe">
+        <div class="alem"></div>
+        <div class="alemichilal"></div>
+        <!--alemin dısında bırakıp - margınle guzel hılal edebılırız anca,alemin içine koysaydık sekıl guzel ince hılal olmazdı-->
+        <div class="alemcizgi"></div>
+        <div class="kubbe"></div>
+        <div class="kubbealti">
+            <div class="pencereler"></div>
+            <div class="pencereler"></div>
+            <div class="pencereler"></div>
+        </div>
+        <div class="turbeorta">
+            <div class="grikemer">
+                <div class="mavikemer"></div>
+            </div>
+        </div>
+        <div class="turbealt">
+            <div class="turbealticgri">
+                <div class="turbealticmavi">
+                    <div class="kapiust"></div>
+                    <div class="kapi">
+                        <div class="solkapi"></div>
+                        <!--Tek bır kapı kanadını(sol) yapıp sagından border yaptık ortadakı cızgı olusmus oldu.-->
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="turbeenalt"></div>
+
+
+
+
+    </div>
+</body>
+
+</html>

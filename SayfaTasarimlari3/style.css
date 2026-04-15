@@ -1,0 +1,405 @@
+/********RESET KODLARI********/
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video,
+button,
+input,
+select,
+textarea {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  vertical-align: baseline;
+  box-sizing: border-box;
+}
+
+/* HTML5 display-role reset for older browsers */
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
+  display: block;
+}
+
+/* Listeler */
+ol,
+ul {
+  list-style: none;
+}
+
+/* Blockquote ve quote */
+blockquote,
+q {
+  quotes: none;
+}
+blockquote::before,
+blockquote::after,
+q::before,
+q::after {
+  content: "";
+  content: none;
+}
+
+/* Tablo */
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+/* Form elemanları */
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: 100%;
+  margin: 0;
+}
+
+/* Görseller ve video */
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Linkler */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Hidden elementler */
+[hidden] {
+  display: none;
+}
+
+/* Scrollbar ve box-sizing */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+/********RESET********/
+
+/*Bilgisayarımızda olmayan bir yazı tipini ekledik.ttf:truetype font,windows'un ıstedıgı,eot:internet explorer'in,svg ve woff da dıger tarayıcıların ıstedıgı soyadıdır.*/
+/*ttf formatını ınternetten bulup denetım masası yazı tıplerıne yuklersek bılgısayarımızda kullanabılırız word'de vs.Ama web sayfamızda dıger tarayıcılarda da gorunsun ıstıyorsak
+dıger 3 formatı da font conventer sıtesıne ttf'yı yukleyıp dıger formatları verırse ındıreceksın.
+@font-face ozellıgını kullanarak da sayfamızı bu yazı turunden haberdar etmıs oluyoruz.css sayfamızın ve dolayısıyla browserlerın bu dosyalardan haberdar olmasını saglıyor font-face*/
+/*!Tüm browserlar ıcın bu 4 dosyayı mutlaka ayarlamamız gerekıyor!*/
+@font-face {
+  font-family: "Open Sans Condensed";
+  src: url(fonts/open_sans_condensed-webfont.eot); /*explorer*/
+  src:
+    local("Open Sans Condensed"),
+    url("fonts/open_sans_condensed-webfont.woff") format("woff"),
+    url("fonts/open_sans_condensed-webfont.ttf") format("truetype"),
+    url("fonts/open_sans_condensed-webfont.svg#Open Sans Condensed")
+      format("svg");
+}
+
+.ust {
+  width: 100%; /*tüm bilgisayarlara tam sıgsın dıye yatayda*/
+  height: 46px;
+  background: #333;
+}
+.orta1 {
+  width: 100%;
+  height: 455px;
+  background: #fff; /*default da zaten beyaz arka plan,yazı ise siyah*/
+  padding: 120px 0 0 0;
+}
+.orta2 {
+  width: 100%;
+  height: 200px;
+  background: #fff;
+}
+.alt {
+  width: 100%;
+  height: 62px;
+  background: #fff;
+  padding: 20px 0 0 0;
+}
+.menu {
+  width: 1078px;
+  height: 46px;
+  margin: 0 auto; /*yatay yönde ortalamak ıcın,o yuzden menu ıcın ayrı bır dıv actık,kelımeler ortaya gelsın dıye,kolaylastırmka ıcın işi*/
+}
+/*.menu ul tanımında yapmamız gerekenler,bosluklar vs. reset kodlarında verıldıgı ıcın dırekt li tanımlarına gectık.ul, ul li, ul li a, ul li a:hover ... seklınde gıtmelı.*/
+.menu ul li {
+  float: left;
+}
+/*Tüm linklerde ortak olanlar için:*/
+.menu ul li a {
+  display: block;
+  text-indent: -2000px; /*menuyu fotolardan olusturuyoruz,yazdıgımız yazıları ekran dısına attık sola dogru -2000px*/
+}
+/*logo isminde id*/
+.menu ul li#logo a {
+  width: 19px;
+  height: 23px;
+  background: url(images/tab_apple.png);
+  margin: 11px 0 0 0;
+}
+.menu ul li#store a {
+  width: 130px;
+  height: 20px;
+  background: url(images/tab_store.png);
+  margin: 15px 0 0 0;
+}
+.menu ul li#mac a {
+  width: 130px;
+  height: 20px;
+  background: url(images/tab_mac.png);
+  margin: 15px 0 0 0;
+}
+.menu ul li#iphone a {
+  width: 130px;
+  height: 20px;
+  background: url(images/tab_iphone.png);
+  margin: 15px 0 0 0;
+}
+.menu ul li#watch a {
+  width: 130px;
+  height: 20px;
+  background: url(images/tab_watch.png);
+  margin: 15px 0 0 0;
+}
+.menu ul li#ipad a {
+  width: 130px;
+  height: 20px;
+  background: url(images/tab_ipad.png);
+  margin: 15px 0 0 0;
+}
+.menu ul li#ipod a {
+  width: 130px;
+  height: 20px;
+  background: url(images/tab_ipod.png);
+  margin: 15px 0 0 0;
+}
+.menu ul li#itunes a {
+  width: 130px;
+  height: 20px;
+  background: url(images/tab_itunes.png);
+  margin: 15px 0 0 0;
+}
+.menu ul li#support a {
+  width: 130px;
+  height: 20px;
+  background: url(images/tab_support.png);
+  margin: 15px 0 0 0;
+}
+.menu ul li#search a {
+  width: 19px;
+  height: 19px;
+  background: url(images/search_icon_white.png);
+  margin: 15px 0 0 0;
+}
+.menu ul li a:hover {
+  opacity: 0.5; /*0 ile bir arası degerlık alıyor yogunluk dıyebılırız.Rengı grılessın dıye resmın ustune gelınce.1 'e dogru yaklasınca kararma azalır.*/
+}
+.spot {
+  width: 280px;
+  height: 150px;
+  background: url(images/ipadair_logo_large.png) center top no-repeat; /*center:yatayda ortada,top:dikeyde üstte*/
+  margin: 0 auto;
+  text-align: center; /*metinleri hizaladık Change is in the Air.'i*/
+  padding: 70px 0 0 0;
+  font: 40px "Open Sans Condensed"; /*!Font tıplerı bırden fazla kelımeden olusuyorsa tırnak ıcınde yazılmalı!Tek veya cıft tırnak*/
+}
+.ipadgorsel {
+  width: 1193px;
+  height: 34px;
+  background: url(images/ipadair_xlarge.jpg);
+  margin: 50px auto 0 auto;
+}
+.ipadalt {
+  width: 375px;
+  height: 40px;
+  margin: 50px auto 0 auto;
+}
+.ipadaltsol {
+  width: 145px;
+  height: 40px;
+  float: left;
+}
+.ipadaltsag {
+  width: 220px;
+  height: 40px;
+  float: left;
+  margin: 0 0 0 10px;
+}
+.ipadaltsol a {
+  font: 32px "Open Sans Condensed";
+  color: #08c;
+  text-decoration: none;
+}
+.ipadaltsag a {
+  display: block; /*a etiketi bır kutu gıbı davranmalı kı ıcıne bır foto ekleyebılelım.*/
+  width: 220px; /*kutu gıbı davranacaksa genıslık ve yukseklıgı olmalı,sahıp oldugu ipadaltsag etıketı ıle aynı genıslık ve yukseklıgı verdık*/
+  height: 40px;
+  font: 32px "Open Sans Condensed";
+  color: #08c;
+  text-decoration: none;
+  background: url("./images/sagok1.png") right no-repeat;
+}
+.ipadaltsol a:hover {
+  color: #333;
+}
+.ipadaltsag a:hover {
+  color: #333;
+  background: url("./images/sagok2.png") right no-repeat;
+}
+.orta2 ul li {
+  float: left;
+  /*her bır resım 4'te bırı sayfanın ama once dısplay:block yapmalıyız kı kutunun genıslıgını vs. tanımlayabılırız.Yukseklıgını ıse a tanımlarında verdık:*/
+  display: block;
+  width: 25%;
+}
+.orta2 ul li a {
+  /*tum a'ları etkıler orta2 ıcındekı,ortak ozellıkler*/
+  /*genıslıgı lı tanımlarında verdık,yukseklıgı de burada*/
+  display: block;
+  height: 200px;
+  text-indent: -2000px;
+}
+.orta2 ul li#a1 a {
+  background: url("images/promo_imac_large.jpg") center;
+}
+.orta2 ul li#a2 a {
+  background: url("images/promo_iphone6_large.jpg") center;
+  margin: 0 0 0 5px;
+}
+.orta2 ul li#a3 a {
+  background: url("images/promo_ios8_large.jpg") center;
+  margin: 0 0 0 5px;
+}
+.orta2 ul li#a4 a {
+  background: url("images/promo_education_large.jpg") center;
+  margin: 0 0 0 5px;
+}
+.alt1 {
+  width: 520px;
+  height: 15px;
+  font: 11px arial;
+  color: #666;
+  margin: 0 auto;
+}
+.alt2 {
+  width: 440px;
+  height: 15px;
+  font: 11px arial;
+  color: #666;
+  margin: 0 auto;
+  margin: 10px auto;
+}
+.alt3 {
+  width: 505px;
+  height: 15px;
+  margin: 0 auto;
+}
+/*hem alt1 hem de alt2'nın ıcındekı a etıkketlerı etıketlensın dıye:*/
+.alt1 a,
+.alt2 a {
+  font: 11px arial;
+  color: #333;
+  text-decoration: none;
+}
+.alt3 a {
+  font: 11px arial;
+  color: #666;
+  text-decoration: none;
+  margin: 0 5px 0 0;
+}
+.alt1 a:hover,
+.alt2 a:hover,
+.alt3 a:hover {
+  text-decoration: underline;
+}

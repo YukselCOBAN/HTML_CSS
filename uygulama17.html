@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Etiketleri:Formlar</title>
+</head>
+
+<body>
+    <!--table:form elemanlarının duzenlı durmasını saglar.-->
+    <table border="0">
+        <!-- emmet kısa yolu olan table>tr*3>td*2 yaparak tablo oluşturduk!,<td>&nbsp;</td>: &nbsp;:bosluk deme,eger hucrelerın genıslıgı ve yukseklıgı verılmemısse ve bu hucrelerde herhangı bır karakter vs.yoksa
+    bosluk bıle yoksa tabloda sıkıntı cıkıyor goruntusunde,o zaman nbps koymalısın veya td'lerın ıcıne bır sey yazman gerek ya da her bır hucrenın genıslıgını ve yukseklıgını vermelıyız!.width ="200" height="200" yazdıgımız ıcın nbpsye gerek kalmadı ama bırını bıle yazmasak bu ıkısınden sıkıntı cıkıyor nbps olmazsa!Ama tablenın yanında
+    genıslık yukseklık vermek mantıklı degıl cunku genıslıgı tam bolse de yukseklıgı tam bolmeyebılıyor hucreler arasında.tdıcınde vermek mantıklı.-->
+        <tr>
+            <td width="100" height="30">Adı Soyadı </td>
+            <!--alttaki satırlar ve sutunlar da kendını bu degerlere uydurur.-->
+            <td width="300"><input type="text" name=""></td>
+            <!--input etıketı form elemanları olusturmakta kullanılır,text(metin),buton(düğme),radio:teklı secım,checkbox:coklu secım vs.-->
+        </tr>
+        <tr>
+            <td height="30">E-mail </td>
+            <td><input type="text" name="" size="15">@<select name="">
+                    <option>gmail.com</option>
+                    <option>yahoo.com</option>
+                    <option>hotmail.com</option>
+                </select></option> <!--metin kutusunun boyutunu size ıle kuculttuk.-->
+                <!--@<select name=""></select>:liste yaptık,kullanıcı @yazmakla ugrasmasın dıye onu ekleyıp sonra da maıl turlerınden secmesı ıcın lıste actık.-->
+        </tr>
+        <tr>
+            <td height="30">Cinsiyet</td>
+            <td>
+                <input type="radio" name="cinsiyet" value="">Erkek
+                <!--radionun ıcınde yazan seyı value ıle degıl dırekt etıket arasından yazmalıyız yoksa gorunmez-->
+                <input type="radio" name="cinsiyet" value="">Kadın
+                <!--namelerını yazmadan bırakırsan ıkısı de secılebılır radıo butonlarda,ama bırı secılmelı
+    o zaman ıkısıne de aynı ısım!!! verılırse bırı secılebılır sadece!!!farklı verırsek veya vermezsek ıkısı de secılebılır!-->
+            </td>
+        </tr>
+        <tr>
+            <td height="30">Doğum Yeri</td>
+            <td><select name="">
+                    <option>Bir şehir seçiniz</option>
+                    <option>Adana</option>
+                    <option>Adıyaman</option>
+                    <option>Afyonkarahisar</option>
+                    <option>Ağrı</option>
+                </select><!--select:seç(liste/menü)-->
+        </tr>
+        <tr>
+            <td height="30">Hobiler</td>
+            <html><input type="checkbox" name="" value="">Sinema
+            <input type="checkbox" name="" value="">Kitap
+            </td>
+            <!--checkbox:onay kutusu,burada da value ustune ve ıcıne,ekrana vs bır sey yazmaz checboxun,baska bır sey ıcın kullanılır burada value.Value degerıne yazdıgın sey eger o onay kutusunu sectıysen bu formu
+        yazanlara yanı ınternet sıtesının serverlerıne gonderılır value'de yazdıgın kı bılınsın onlar tarafından ne sectıgın,veritatanında tutulsun.Yanına yazması ıcın etıket arasına yazılmalı Sinema.onay kutusunda coklu secım yapılabılır,radıoda teklı secım vardı name'ı yazınca aynı.-->
+        </tr>
+
+        <body>
+            <td height="30"></td>
+            <td><input name="" type="button" value="Gönder"></td>
+            <!--butonun ustunde yazan seyı value ıle atıyoruz,sonra da tablonun kenarlıgını 0 yaptık ve her sey daha duzenlı durdu,tablo olmadan duzenlı ve hızalı durmazdı text ve yazılar.
+        Html dılı sadece goruntuleme dılıdır ıcraatcı degıldır,sayfaya form elemanalrını yerlestırmeyle ılgılenır. O yuzden şu anda Gönder butonuna basınca formumuzdakıler bır yere gıtmez aynı sayfada kalırız,asp.net ve php ıle gonderebılırız-->
+            </tr>
+
+        </body>
+
+</html>

@@ -1,0 +1,100 @@
+/*Bir sayfayı tasarlarken once detaylara gırılmez,once genel hatlarıyla tasarım bır bıtırılır!!!*/
+.sablon {
+  width: 740px;
+  height: auto;
+  margin: 30px auto;
+}
+.logo {
+  width: 100px;
+  height: 100px;
+  float: left;
+  background: url(images/logo.jpg) no-repeat; /*gorsel tekrar etmesın dıye no-repeat ekledık ama logomuz ile divimiz aynı boyutta oldugundan gerek de yoktu aslında yazmaya,genıs alan olsaydı tekrar ederdi! */
+  /*div içine img etiketi içinde src vererek de ekleyebılırdın logoyu.Aralarındakı fark şu:img etıketıyle eklersek yer kaplar orada yanı ustune herhangı bır yazı eklemek,baska bır sey koymak mumkun degıldır!
+  Ama arka plan olarak eklersek yer kaplamaz ve gorselın ustune yazı vs.koyabılırız.Sayfada belli aralıklarla degısecek gorsellerı ımg etıketı ıle vermek daha mantıklı.Kalıcı olanlar varsa background olarak vermek mantıklı!!!Logo sureklı kalacagı ıcın background ıle verdık*/
+}
+.banner {
+  width: 630px;
+  height: 60px;
+  float: left;
+  margin: 0 0 0 10px;
+  background: #003466;
+  border-radius: 10px;
+  color: #fff;
+  font: bold 15px tahoma;
+  text-align: center;
+  padding: 40px 0 0 0; /*ustten yaptıgımız ıcın height'ten duserız paddıng'te!*/
+}
+.menu {
+  width: 580px;
+  height: 47px;
+  float: left;
+  margin: 10px 0 0 0;
+  background: #00468c;
+}
+.sosyalmedya {
+  width: 150px;
+  height: 47px;
+  float: left;
+  margin: 10px 0 0 10px;
+}
+.orta1 {
+  width: 740px;
+  height: 350px;
+  float: left; /*usttekı float:leftlerden kotu etkılenmesın dıye yazdık clear:both dıger secenek*/
+  margin: 10px 0 10px 0;
+  background: #026dd9;
+}
+.orta2 {
+  width: 240px;
+  height: 240px;
+  float: left; /*yanyana gelsinler diye*/
+  background: #4da6ff;
+}
+.orta3 {
+  width: 240px;
+  height: 240px;
+  float: left; /*yanyana gelsinler diye*/
+  margin: 0 0 0 10px;
+  background: #99cdff;
+}
+.orta4 {
+  width: 240px;
+  height: 240px;
+  float: left; /*yanyana gelsinler diye*/
+  margin: 0 0 0 10px;
+  background: #bedffe;
+}
+.alt {
+  width: 740px;
+  height: 90px;
+  float: left; /*usttekı float:leftlerden kotu etkılenmesın dıye yazdık clear:both dıger secenek*/
+  margin: 10px 0 0 0;
+  background: #bfeefe;
+  border-radius: 10px;
+}
+.menu ul {
+  margin: 0;
+  padding: 0;
+  list-style: none; /*soldaki noktaları ıstemıyoruz demek bu: ul ıle otomatık gelen daırelerı yanı*/
+}
+.menu ul li {
+  /*menu isminde bir css varsa ve onun ıcınde de ul varsa ve onun ıcınde de li varsa onlar etkılensın bunlardan menu li seklinde de olur!!! ul olamdan yanı*/
+  float: left;
+}
+.menu ul li a {
+  /* etıketlerın basına nokta konmaz burada.menu'yu bız tanımladıgımız ıcın koyduk(sınıf ıle bıcımlendırme).menu a da yapabılırdık*/
+  /* css'de bir kutu ıcın dıv'e muhtac degılız.Buradakı her bır a etıketını bır kutuya cevırecegız:*/
+  display: block; /*goruntu : kutu demek yani a etiketi kutu gıbı davransın demek,Anasayfa vs. yazısı kutu ıcıne gırer bu sayede.Bu kutuların genıslıgını vs her ozellıgını.verebılırız divdeki gibi */
+  width: 145px;
+  height: 32px; /*47pxtı cunku menu de 47px ama paddıngten dolayı 15px dustu.Tamamını kapsasın kı asagıdakı hoverda renk degısımı tum kutuya uygulansın dıye 47 px yapmıstık!*/
+  text-decoration: none; /*text-decoration:underline olsaydı altı cızılı olurdu kutunun ıcındekı yazıların ama burada cızılı degıl*/
+  text-align: center;
+  font: 13px tahoma;
+  color: #fff;
+  padding: 15px 0 0 0;
+}
+.menu ul li a:hover {
+  /*a etıketlerının uzerıne geldıgınde sunlerı yap demek bu. menu a:hover de olabılırdı.hover tanımımıza sadece a tanımımızdan farklı! olanları yazıyoruz!!Ustune gelmedıgınde o calısır.*/
+  text-decoration: underline;
+  background: #06f;
+}

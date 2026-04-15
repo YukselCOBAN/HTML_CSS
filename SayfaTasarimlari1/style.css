@@ -1,0 +1,319 @@
+/*boş bır sayfaya basladıgımızda mınıcık bosluklar olur margın vs.uygulatmasak da ustten ve soldan-Bu da sundan kaynaklı:html sayfasındakı 
+head,meta vs.'den kaynaklı bolsuklardır bunlar ama ustune gelınce margın:0 paddıng:0 gorunur.Default dış boşlukları vardır yanı sayfanın.O yuzden
+bu boşlukları sıfırlamamız gerek mınık de olsalar.Sayfada hakımıyet tamamen bizde olmalı!Ustten ve soldan eksı margın verınce tam sol uste yerlesır.Ama boyle yapmadık.reset kodlarıyla yaptık!!!Her sayfaya yapılmalı css basında */
+/********RESET KODLARI********/
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video,
+button,
+input,
+select,
+textarea {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  vertical-align: baseline;
+  box-sizing: border-box;
+}
+
+/* HTML5 display-role reset for older browsers */
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
+  display: block;
+}
+
+/* Listeler */
+ol,
+ul {
+  list-style: none;
+}
+
+/* Blockquote ve quote */
+blockquote,
+q {
+  quotes: none;
+}
+blockquote::before,
+blockquote::after,
+q::before,
+q::after {
+  content: "";
+  content: none;
+}
+
+/* Tablo */
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+/* Form elemanları */
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: 100%;
+  margin: 0;
+}
+
+/* Görseller ve video */
+img,
+video {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Linkler */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Hidden elementler */
+[hidden] {
+  display: none;
+}
+
+/* Scrollbar ve box-sizing */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+/********RESET********/
+
+.hepsi {
+  width: 760px;
+  height: auto;
+  margin: 10px auto;
+}
+.menu {
+  /*Birleşik resimli yatay menü*/
+  width: 400px;
+  height: 50px;
+  margin: 0 0 0 11px;
+}
+.ustgorsel {
+  width: 760px;
+  height: 150px;
+  background: url("images/ustgorsel.jpg") no-repeat; /*img ıle verseydık ustune yazı yazbılırdık ama bır suru seyle ılgılenecektık,ek ısten kurtulduk arka plan olarak vererek.*/
+}
+.ortasol {
+  width: 415px;
+  height: 322px;
+  float: left;
+  font: 12px tahoma;
+  color: #999;
+}
+.ortasag {
+  width: 315px;
+  height: 322px;
+  float: left;
+  margin: 0 0 0 20px;
+  font: 11px tahoma;
+  color: #ccc;
+}
+.altsol {
+  width: 435px;
+  height: 68px;
+  float: left;
+  font: 11px tahoma;
+  color: #ccc;
+  border-top: 1px solid #ccc;
+  padding: 30px 0 0 0;
+}
+.altsag {
+  width: 325px;
+  height: 68px;
+  float: left;
+  border-top: 1px solid #ccc;
+  padding: 30px 0 0 0;
+  font: 11px tahoma;
+  color: #ccc;
+}
+.altsag a {
+  text-transform: capitalize; /*Sadece ilk harflerı buyuk yapar ama eger 
+  buyuk harf varsa yazının ılk harfı dısında,o zaman o buyuk harf kalır oyle,kucultmez onu.Bu bır sıkıntı css'te*/
+}
+.altsag a:hover {
+  color: #d36818;
+  text-decoration: underline;
+}
+/*.menu ul {
+  /*margin: 0;
+  padding: 0; 
+  list-style: none; Bunlar zaten reset kodlarında var o yuzden gerek kalmadı!
+}*/
+.menu ul li {
+  float: left;
+}
+.menu ul li a {
+  /*a etıketlerının ORTAK ÖZELLİKLERİ burada yazılır.*/
+  display: block;
+  /*gorsellerın yukseklıklerı aynı ama genıslıklerı farklı o yuzden sadece height'i verdik.Onda da 3'e bolduk cunku resımde alt alta 3 about var ve toplam 150px*/
+  height: 50px;
+  text-indent: -2000px; /*Yazıları resımdennaldıgımız ıcın sola gonderdık ekranda gorunmesın dıye*/
+}
+.menu ul li#about a {
+  width: 71px; /*gorsele bakarak yazdık!height'i uste yazdıgımız ıcın tekrar yazmaya gerek yok,burayı da kapsar o!*/
+  background: url(images/css-baliklama16.gif) 0 -100px no-repeat; /*herhangı bır koordınat vermeyınce ust kısmını aldı 71px ve 50px'lık wıdth ve heıght'i.Ama bıze alt lazım:koordınatları da background:position yerıne dırekt background ıcınde yazabılırız boyle.*/
+}
+.menu ul li#services a {
+  width: 84px;
+  background: url(images/css-baliklama17.gif) no-repeat; /*resmın ıstedıgımız yerı geldıgı ıcın koordınat vermeye gerek kalmadı ustunu ıstıyorduk zaten ya da 0 0 yazabılırız de gerek yok*/
+}
+.menu ul li#portfolio a {
+  width: 95px;
+  background: url(images/css-baliklama18.gif) 0 0 no-repeat;
+}
+.menu ul li#contact a {
+  width: 95px;
+  background: url(images/css-baliklama19.gif) 0 0 no-repeat;
+}
+/*about ustune gelınce degısıklık olmadıgı ıcın hover'ı olmayacak*/
+
+.menu ul li#services a:hover {
+  /*a tanımımızdan farklı olanlar verılecek,degısecekler verılecek!*/
+  background: url(images/css-baliklama17.gif) 0 -100px no-repeat;
+}
+.menu ul li#portfolio a:hover {
+  /*a tanımımızdan farklı olanlar verılecek,degısecekler verılecek!*/
+  background: url(images/css-baliklama18.gif) 0 -100px no-repeat; /*en sol ve ustu baz alıyoruz koordınatta*/
+}
+.menu ul li#contact a:hover {
+  /*a tanımımızdan farklı olanlar verılecek,degısecekler verılecek!*/
+  background-position: 0 -100px;
+}
+.ustgorselicyazi {
+  /*gorsel ustundekı yazıyı buraya yazacagız,onun ıcın ayrı bır dıv actık,gorseldekı sıyah kutuya denk gelecek sekılde yerlestırdık.*/
+  width: 250px;
+  height: 30px;
+  float: left; /*daha once yapılan float:left'ten kotu etkılenmesın dıye*/
+  margin: 60px 0 0 510px; /*Bunun dıvınden once gelen dıv menu dıvıdır ustgorsel degıl o yuzden menu ıle arasında 60px koyar cunku default olarak position:static'tir ve o 
+  da kendınden once gelen elemana gore konumlanır!!!O yuzden 60px ustten margınden vazgecıp ustgorsel dıvıne 60px paddıng verırız eger kaysaydı ekran ama kaymadı bızde,hocada kaydı!
+  Yani position:static ozellıgı verılmıs dıv'lerden margin uygularken extra dıkkat etmemız gerek cunku bu dıvler kendınden once gelen ve position:static olan dıv'ı baz alırlar bosluklarda
+  Ayrıca ıc ıce dıvde en dıstakı dıvden bır oncekı dıkkate alınıyor.Ic ıce dıv'de ıc ıce gelenler ard arda gelmıs olmuyor dıstakının!*/
+  font: 20px verdana;
+  color: #fff;
+}
+.yazi1 {
+  /*span'e uygulanacak css*/
+  font: bold 23px verdana;
+  color: #fff;
+}
+.yazi2 {
+  /*span'e uygulanacak css*/
+  font: bold 17px tahoma;
+  color: #f60;
+}
+.yazi3 {
+  /*span'e uygulanacak css*/
+  font: bold 13px tahoma;
+  color: #888;
+}
+.yazi4 {
+  font: 21px tahoma;
+  color: #c95e4e;
+  text-transform: uppercase; /*İngilizce harfleri buyuk harfe donusturur sadece turkce olanları donusturemez*/
+}
+.ortasol a {
+  /*resettekınden ayrılsın dıye*/
+  text-decoration: underline;
+  color: blue;
+}
+.yazi5 {
+  /*span'e uygulanacak css*/
+  font: 11px tahoma;
+  color: #d36818;
+}

@@ -1,0 +1,434 @@
+/********RESET KODLARI********/
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video,
+button,
+input,
+select,
+textarea {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  vertical-align: baseline;
+  box-sizing: border-box;
+}
+
+/* HTML5 display-role reset for older browsers */
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
+  display: block;
+}
+
+/* Listeler */
+ol,
+ul {
+  list-style: none;
+}
+
+/* Blockquote ve quote */
+blockquote,
+q {
+  quotes: none;
+}
+blockquote::before,
+blockquote::after,
+q::before,
+q::after {
+  content: "";
+  content: none;
+}
+
+/* Tablo */
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+/* Form elemanları */
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: 100%;
+  margin: 0;
+}
+
+/* Görseller ve video */
+img,
+video {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Linkler */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Hidden elementler */
+[hidden] {
+  display: none;
+}
+
+/* Scrollbar ve box-sizing */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+/********RESET********/
+
+.hepsi {
+  width: 1000px;
+  height: auto;
+  margin: 0 auto;
+}
+.menu {
+  width: 1000px;
+  height: 46px;
+  background-color: #333;
+}
+.orta1 {
+  width: 250px;
+  height: 85px;
+  margin: 40px auto 0 auto;
+  /* ! background-image: url("./images/ip6slogo.png"); bu sekılde veremeyız cunku fotonun boyutu buyuk kaldı,img etıketı ıle verdık html tarafında ve boyutunu ayarladık.*/
+}
+.orta2 {
+  width: 883px;
+  height: 406px;
+  margin: 0 auto;
+  background: url("images/6sbanner.png") center no-repeat;
+  padding: 327px 0 0 20px;
+}
+.orta3 {
+  width: 883px;
+  height: 45px;
+  margin: 0 auto;
+  background: url("./images/shadow.png");
+}
+.orta4 {
+  width: 703px;
+  height: 200px;
+  margin: 0 auto;
+  font: 20px helvetica;
+  color: #666;
+  text-align: center;
+}
+.orta5 {
+  width: 1000px;
+  height: 480px;
+  background: #333 url("./images/3dtouch.jpg") right no-repeat; /*aynı anda hem renk hem görsel verebılıyoruz*/
+  padding: 70px 0 0 120px;
+}
+.orta6 {
+  width: 840px;
+  height: 45px;
+  margin: 40px auto 0 auto;
+  border-bottom: 1px solid #333;
+}
+.orta7 {
+  width: 840px;
+  height: 229px;
+  margin: 40px auto;
+}
+.orta8 {
+  width: 840px;
+  height: 229px;
+  margin: 0 auto;
+  background: url("./images/ayraclar.png") no-repeat;
+}
+.alt {
+  width: 840px;
+  height: 20px;
+  margin: 80px auto 40px auto;
+  background: url(images/footer.png);
+  padding: 5px 0 0 0;
+}
+.menu ul li {
+  float: left;
+}
+.menu ul li a {
+  display: block;
+  margin: 0 0 0 60px;
+  text-indent: -2000px;
+}
+.menu ul li#logo a {
+  width: 20px;
+  height: 44px;
+  background-image: url("./images/logo.gif");
+  margin: 0 0 0 30px; /*genel a margin'i degıl de ozel bu margin gecerlı olur artık logo için*/
+}
+.menu ul li#mac a {
+  width: 31px;
+  height: 44px;
+  background-image: url("./images/mac.gif");
+}
+.menu ul li#ipad a {
+  width: 30px;
+  height: 44px;
+  background-image: url("./images/ipad.gif");
+}
+.menu ul li#iphone a {
+  width: 48px;
+  height: 44px;
+  background-image: url("./images/iphone.gif");
+}
+.menu ul li#watch a {
+  width: 44px;
+  height: 44px;
+  background-image: url("./images/watch.gif");
+}
+.menu ul li#tv a {
+  width: 20px;
+  height: 44px;
+  background-image: url("./images/tv.gif");
+}
+.menu ul li#music a {
+  width: 40px;
+  height: 44px;
+  background-image: url("./images/music.gif");
+}
+.menu ul li#destek a {
+  width: 48px;
+  height: 44px;
+  background-image: url("./images/destek.gif");
+}
+.menu ul li#search a {
+  width: 20px;
+  height: 44px;
+  background-image: url("./images/search.gif");
+  margin: 0 0 0 100px;
+}
+.menu ul li#shop a {
+  width: 18px;
+  height: 44px;
+  background-image: url("./images/shop.gif");
+  margin: 0 0 0 100px;
+}
+.menu ul li a:hover {
+  opacity: 0.5;
+}
+.orta2ic1 {
+  width: 66px;
+  height: 55px;
+  float: left;
+  margin: 14px 0 0 0;
+}
+.orta2ic2 {
+  width: 36px;
+  height: 52px;
+  float: left;
+  margin: 17px 0 0 60px;
+}
+.orta2ic3 {
+  width: 42px;
+  height: 51px;
+  float: left;
+  margin: 18px 0 0 60px;
+}
+.orta2ic4 {
+  width: 71px;
+  height: 69px;
+  float: left;
+  margin: 0 0 0 300px;
+}
+.orta2ic5 {
+  width: 67px;
+  height: 69px;
+  float: left;
+  margin: 0 0 0 40px;
+}
+.orta2ic6 {
+  width: 67px;
+  height: 69px;
+  float: left;
+  margin: 0 0 0 40px;
+}
+.orta4 span {
+  font: bold 19px helvetica;
+  color: #333;
+  clear: both;
+}
+.orta5ic {
+  width: 360px;
+  height: 300px;
+  text-align: center;
+  font: 14px helvetica;
+  color: #ddd;
+}
+.orta5ic span {
+  font: bold 22px helvetica;
+  color: #eee;
+}
+/*.orta6 ul tanımında yapacagımız seyler reset kodlarında oldufu ıcın li'den devam edıyoruz:*/
+.orta6 ul li {
+  float: left;
+  display: block; /*a etıketlerımız olmadıgı ıcın lı'ye verdık kutuya cevırmeyı*/
+  width: 210px;
+  height: 35px;
+  text-align: center;
+  padding: 10px 0 0 0;
+  font: 500 22px helvetica; /*kalınlığı bold yerıne sayıyla verebiliriz boyle*/
+  color: #666;
+}
+.orta7 ul li {
+  float: left;
+  display: block;
+  width: 176px;
+  height: 229px;
+  margin: 0 17px 0 17px;
+}
+.orta8 ul li {
+  display: block;
+  float: left;
+  height: 229px;
+  text-align: center;
+  font: 500 20px helvetica; /*!font,line-height'ten onde olmalı!*/
+  line-height: 60px;
+  color: #666;
+}
+.orta8 ul li#p1 {
+  width: 190px;
+}
+.orta8 ul li#p2 {
+  width: 230px;
+}
+/*buton ozellıkleri:*/
+.orta8 ul li input {
+  width: 90px;
+  height: 24px;
+  background: url("./images/satinal.png") no-repeat;
+  border: none;
+  cursor: pointer; /*! fare ısaretcısnıı poınter'e cevırır yanı ele.Lınk yok butonlarda normalde ama bunun sayesınde varmıs gıbı gorunur*/
+}
+.alt ul li {
+  /* .alt ul li a demedık deseydık a ıcınde olmayan Telif Hakları... yazısı etkılenmezdı bu ortak ozellıklerden o yuzden a demedık*/
+  float: left;
+  display: block;
+  height: 20px;
+  font: 13px helvetica;
+  color: #666;
+}
+.alt ul li#a1 {
+  width: 250px;
+  letter-spacing: -1px; /*harfler bırbırıne yaklassın kı verdıgımız wıdth degerıne sıgsın asagı gıtmesın dıye harf bosluguna -1px verdık*/
+  /*text-align: center; demedık cunku sola dayalı olması gerek,asagıdakılere dedık ama*/
+}
+.alt ul li#a2 {
+  width: 170px;
+  text-align: center;
+}
+.alt ul li#a3 {
+  width: 150px;
+  text-align: center;
+}
+.alt ul li#a4 {
+  width: 170px;
+  text-align: center;
+}
+.alt ul li#a5 {
+  width: 100px;
+  text-align: center;
+}
+
+.alt ul li a {
+  font: 13px helvetica;
+  color: #666;
+  text-decoration: none;
+}
+.alt ul li a:hover {
+  text-decoration: underline;
+}

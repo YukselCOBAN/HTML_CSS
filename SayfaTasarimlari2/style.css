@@ -1,0 +1,373 @@
+/********RESET KODLARI********/
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video,
+button,
+input,
+select,
+textarea {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  vertical-align: baseline;
+  box-sizing: border-box;
+}
+
+/* HTML5 display-role reset for older browsers */
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
+  display: block;
+}
+
+/* Listeler */
+ol,
+ul {
+  list-style: none;
+}
+
+/* Blockquote ve quote */
+blockquote,
+q {
+  quotes: none;
+}
+blockquote::before,
+blockquote::after,
+q::before,
+q::after {
+  content: "";
+  content: none;
+}
+
+/* Tablo */
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+/* Form elemanları */
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: 100%;
+  margin: 0;
+}
+
+/* Görseller ve video */
+img,
+video {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Linkler */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Hidden elementler */
+[hidden] {
+  display: none;
+}
+
+/* Scrollbar ve box-sizing */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+/********RESET********/
+
+body {
+  background: url(images/bg.gif);
+}
+.hepsi {
+  width: 821px;
+  height: auto;
+  margin: 20px auto;
+}
+.logo {
+  width: 229px;
+  height: 94px;
+  /*sayfada degişmeyecek gorselleri arka plan resmı olarak,degişecek olanları img etiketi ile vermek mantıklı,img etiketi yer kaplar.*/
+  background: url(images/logo.gif);
+}
+.menu {
+  width: 821px;
+  height: 42px;
+  background: url(images/menu_bg.gif);
+}
+.orta {
+  width: 821px;
+  height: 730px;
+  background: #e9e5e2;
+  padding: 30px 0 0 20px;
+}
+.alt {
+  width: 821px;
+  height: 50px;
+  background: url(images/csstemplatesmarket.gif) right no-repeat; /*divin sağına attık resmı*/
+  clear: both; /*float kullanıldıktan sonra diğer divlerin etkilenmemesi için clear:both kullanılır.*/
+}
+.menu ul li {
+  float: left;
+}
+.menu ul li a {
+  /*kutu gibi davranma:*/
+  display: block;
+  width: 80px;
+  height: 42px;
+  font: bold 12px tahoma;
+  color: #fff;
+  text-decoration: none;
+  /*center:yatayda koordinat,bottom:dikeyde koordinatı ifade eder:*/
+  text-align: center;
+  padding: 12px 0 0 0;
+}
+.menu ul li#home a {
+  background: url(images/menu_bullet.gif) center bottom no-repeat;
+}
+/*Farklı özellikler sadece:*/
+.menu ul li a:hover {
+  background: url(images/menu_bullet.gif) center bottom no-repeat;
+}
+.orta1 {
+  width: 456px;
+  height: 30px;
+  background: url(images/checked.gif) no-repeat;
+  float: left;
+  font: 20px tahoma;
+  color: #24a4b7;
+  padding: 0 0 0 40px;
+  letter-spacing: 2px; /*harfler arasındaki boşluk*/
+}
+.yazi1 {
+  font: bold 24px tahoma;
+  color: #d95b27;
+}
+.orta2 {
+  width: 481px;
+  height: 187px;
+  background: url(images/welcome_box.gif) no-repeat;
+  float: left;
+  font: 12px tahoma;
+  color: #000;
+  padding: 25px 40px 0 25px;
+  text-align: justify; /*metin soldan ve sağdan hizalanır,aynı hizaya gelir sütunda*/
+  line-height: 20px; /*satır yüksekliği,satır aralığı için*/
+}
+.yazi2 {
+  font: bold 12px tahoma;
+  color: #d17750;
+}
+.readmore {
+  width: 83px;
+  height: 23px;
+  background: url(images/read_more_bg.gif) no-repeat;
+  margin: 10px 0 0 325px;
+  padding: 0 0 0 20px;
+}
+.readmore a {
+  font: bold 11px tahoma;
+  color: #fff;
+  text-decoration: none; /*başta altı çizili değil linkin*/
+}
+.readmore a:hover {
+  text-decoration: underline;
+}
+.orta3 {
+  width: 187px;
+  height: 265px;
+  float: left;
+  margin: -25px 0 0 80px;
+}
+.orta4 {
+  width: 466px;
+  height: 162px;
+  float: left;
+  font: bold 13px tahoma;
+  padding: 10px 0 0 30px;
+}
+.orta4 ul li {
+  display: block; /*sırasız liste(görselli)var ve arka plan fotosu eklemek için kutuya çevirdik her bir etiketi.*/
+  width: 410px;
+  height: 25px;
+  background: url(images/bullet_list.gif) no-repeat;
+  font: normal 11px tahoma; /*bold olmasını istemiyorsan yan boş bırakırsın ya da "normal" yazarsın*/
+  padding: 4px 0 0 8px;
+}
+.yazi3 {
+  font: bold 12px tahoma;
+  color: #000;
+}
+.orta5 {
+  width: 288px;
+  height: 159px;
+  float: left;
+  background: url(images/text_box.gif) no-repeat;
+  padding: 20px 0 0 20px;
+}
+.orta5 td {
+  font: bold 11px tahoma;
+}
+.orta5 td span {
+  font-size: 15px; /*sadece yazı boyutu vereceksek bu yeterli,üsttekinden de etkileniyor.*/
+}
+.metinkutusu {
+  border: 1px solid #b5c6d0;
+  border-radius: 5px;
+  width: 150px;
+  height: 21px;
+}
+.dugme {
+  width: 83px;
+  height: 24px;
+  background: url(images/login.gif);
+  border: none;
+}
+.orta6 {
+  width: 496px;
+  height: 259px;
+  float: left;
+  font: bold 13px tahoma;
+  padding: 10px 0 0 30px;
+  margin: 10px 0 0 0;
+}
+.orta6 ul li {
+  display: block;
+  width: 400px;
+  height: 90px;
+  background: url(images/news_icon.gif) no-repeat;
+  border-bottom: 1px dashed #ccc; /*kesikli çizgi dashed*/
+  font: 13px tahoma;
+  padding: 0 0 0 40px;
+  text-align: justify;
+}
+.orta7 {
+  width: 288px;
+  height: 25px;
+  float: left;
+  font: bold 14px tahoma;
+  margin: 20px 0 0 -30px;
+}
+.orta8 {
+  width: 288px;
+  height: 159px;
+  float: left;
+  background: url(images/text_box.gif);
+  font: 12px tahoma;
+  font-style: italic; /*font:içinde de tanımlayabilirdik*/
+  text-align: justify;
+  padding: 20px 10px 0 20px;
+  margin: 0 0 0 -30px;
+  line-height: 20px; /*satır yüksekliği,satır aralığı için*/
+}
+.orta8 span {
+  font-weight: bold; /*font-weight: bold;kalın yapmak için.*/
+}
+.alt ul li {
+  float: left;
+}
+.alt ul li a {
+  display: block;
+  padding: 3px 10px; /*genişlik ve yukseklık a etıketlerı arasındakı metne gore belırlensın dıye sabıt wi
+  dth height vermedık*/
+  font: 13px tahoma;
+  color: #757266;
+  text-decoration: none;
+}
+.alt ul li a:hover {
+  text-decoration: underline;
+}

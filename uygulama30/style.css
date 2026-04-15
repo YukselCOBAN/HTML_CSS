@@ -1,0 +1,279 @@
+.menu1 {
+  /*!DİKEY MENÜ*/
+  width: 130px;
+  height: 160px;
+  margin: 10px 0 0 0;
+}
+.menu1 ul {
+  /*iç ve dış bosluklar ul'de kurtulunur! .menu1 yerine ul yerıne sadece ul yazsaydık sayfadakı tüm ul'ler etkılenırdı ama bız menu1'ın ıcındekı ul'ler etkılensın ıstıyoruz burada!*/
+  margin: 0;
+  padding: 0;
+  list-style: none; /*daıre gıtsın dıye basındakı,lıstenın*/
+}
+
+.menu1 ul li a {
+  display: block; /*a etiketlerinin her bırı bır kutuya donustu!Artık kutunun genıslıgını,rengını vs.verebılırız.Yenı ozellıkler koyabılırız ustune gelındıgınde su olsun vs.dıye.*/
+  width: 125px;
+  height: 24px;
+  background: #fcc;
+  color: #930;
+  font: bold 12px tahoma;
+  text-decoration: none; /*kelımelerın altı cızılı olmasın dedık*/
+  padding: 8px 0 0 5px;
+}
+.menu1 ul li a:hover {
+  /*uzerıne geldıgınde. menu1 a:hover de olurdu veya .menu1 li a:hover vs.Farklı olanlar buraya yazılmalı,hemen usttekılerın aynısı+farklılıklar da yazılabılırdı  ama gerek yok,sadece farklı olanları yazsak daha ıyı!Cunku burada olmayanlar a'ya vermıs oldugumuz tanımlarda va.Üzerıne gelındıgınde bu,gelınmedıgınde usttekı calısır.Yanı entegre. */
+  color: #fff;
+  background: #930;
+}
+
+.menu2 {
+  /*!YATAY MENÜ*/
+  width: 600px;
+  height: 32px;
+  margin: 10px 0 0 0;
+}
+.menu2 ul {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.menu2 ul li {
+  float: left; /*yatay menu oldugu ıcın,dıkey menude gerek yok!*/
+}
+.menu2 ul li a {
+  display: block;
+  width: 120px;
+  height: 24px;
+  background: #fcc;
+  color: #930;
+  font: bold 12px tahoma;
+  text-decoration: none; /*kelımelerın altı cızılı olmasın dedık*/
+  padding: 8px 0 0 0;
+  text-align: center; /*Anasayfa yazısının bastakı boslugu olsun dıye,padding ıle de verılebılır*/
+}
+.menu2 ul li a:hover {
+  color: #fff;
+  background: #930;
+}
+
+.menu3 {
+  /*!YATAY MENÜ2*/
+  width: 510px;
+  height: 32px;
+  margin: 30px 0 0 0;
+}
+.menu3 ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.menu3 ul li {
+  /*menudeki her bir secenek==li. float:left uygulanmalı yatay menu oldugundan*/
+  float: left;
+}
+.menu3 ul li a {
+  /*!her bırı kutu halıne gelecek yıne lınklerın ama bu sefer genıslık ve yukseklık vermeyecegız,standart bır yukseklıgı olmayacak,yazı uzadıkca genıslıgı de uzayacak,kısa yazının kutusu da kısa olacak-> bu sefer padding sayesınde genıslık ve yukselık belırtecegız:*/
+  display: block;
+  background: #fcc;
+  padding: 9px 25px; /*Menu seceneklerımızın her bırı gerektıgı kadar genıslık ve yukseklıge sahıp burada,esıt degıl:bosluklar vererek olması gerektıgı kadar oldu genıslık ve yukseklıklerı:kısanyazıda kısa,uzun yazıda uzun gıbı!!! */
+  color: #930;
+  font: bold 12px tahoma;
+  text-decoration: none;
+  text-align: center;
+}
+.menu3 ul li a:hover {
+  color: #fff;
+  background: #930;
+}
+
+.menu4 {
+  /*!DİKEY AÇILIR MENÜ*/
+  width: 152px;
+  height: 170px;
+  margin: 30px;
+}
+.menu4 ul {
+  /*menu4'un ıcındekı tum ul'lerden etkılenır -> 3 tane ul etkılenecek!!!*/
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.menu4 ul li a {
+  display: block;
+  width: 150px;
+  /*yukseklık padding ıle tanımlanacak!;*/
+  background: #fcc;
+  color: #930;
+  font: bold 12px tahoma;
+  text-decoration: none;
+  padding: 5px 5px; /*height olmadıgı ııcn heıght'ten dusmeyecegız wıdth'ten dusurecegız.*/
+  border: 1px solid #800;
+}
+.menu4 ul li a:hover {
+  color: #fff;
+  background: #930;
+}
+.menu4 ul li {
+  position: relative; /*goreceli konumlandırma-yanı bırbırını takıp edecek sekılde konumlandırsın bu li'ler.Bu sayede asagıdakı position:absolute ıle alt lıstemız hakkımızda ve hızmetlerımızın 
+  yanına gelır ustune gelınce fareyle,bunu yapmasaydık sayfanın boş olan en ustune gıderdı alt lıstelerımız!*/
+  /*Dikey acılır menulerde her bır li'ye position relative vermeliyız ki menu seceneklerımız bırbırını takıp etsın ve position:absolute verdıgımız alt lıstemız de sayfanın en ustunu ve en solunu secmesın hedef olarak,kendınden oncekı li'yı secsın konum belırlemede
+  Yani position:absolute'ye kımı baza alacagını soyluyoruz:kendısınden oncekı elemanı baz alsın dıye relatıve koyduk buraya,ul'den oncekı eleman da li bızde*/
+}
+.menu4 ul li ul {
+  display: none; /*Başlangıcta alt listelerımız ekranda gorunmesın dıyoruz*/
+  position: absolute; /*mutlak konumlandırma-kendınden oncekı elemanları dıkkate almaz,bulundugu yerın ust tarafını ve en sol tarafını dıkkate alır yanı sayfanın en ustunu ve en sagını,dıger elemanlar var mı yok mu bakmaz hıc ama usttekı
+  position:relative sayesınde li'ler bırbırını takıp edecek sekılde,dıkkate alacak sekılde konumlanır,yanı yana gelecek
+  position:absolute kullandıysak bosluklar margın ıle verılmez left ve top parametrelerı ıle verılır!Sonuc:kendısınden oncekı lı 'yı baz alarak hemen soluna left ile,top::0 ıle de hakkımızda ve hızmetlerımız'in ust noktasını baz alarak yerlesti!*/
+  left: 162px; /*yanda gorunsun*/
+  top: 0; /**/
+}
+.menu4 ul li:hover ul {
+  /*menu4 ıcınde ul ve onun da ıcınde li varsa ve bu li'lerin uzerıne gelmıssek o li'lerin ve o li ıcınde de ul varsa sunlar uygulansın demek.
+  Yani Hakkımızda ve hızmetlerımızın ustune gelmıssek kutu olarak goster dıyecegız.*/
+  display: block;
+}
+
+.menu5 {
+  /*! YATAY AÇILIR MENÜ*/
+  width: 610px;
+  height: 150px;
+  margin: 50px 0 0 0;
+}
+.menu5 ul {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.menu5 ul li {
+  float: left;
+  position: relative; /*Bu li baz alsın altındakı ul'ler konumlanırken dıyoruz!Bırbırınızı takıp edın.Altındakı ul'buradakı lı
+  'lerı dıkkate alır,bunu yazmasaydık posıtıon:absolute ıle sayfanın ust ve solunu dıkkate alırdı!*/
+}
+.menu5 ul li a {
+  display: block;
+  width: 120px;
+  background: #fcc;
+  color: #930;
+  font: bold 12px tahoma;
+  text-decoration: none;
+  padding: 9px 0; /*height:padding ıle verıldı ustten ve alttan içeriden boslukla*/
+  text-align: center;
+  border: 1px solid #800;
+}
+.menu5 ul li a:hover {
+  color: #fff;
+  background: #930;
+}
+.menu5 ul li ul {
+  /*ALT MENULERIMIZ burada oldugu ıcın posıtıon:absolute burada olmalı ve yerlerı!*/
+  /*2 tane ul bu sarta uyuyor*/
+  display: none; /*Başlangıcta alt listelerımız ekranda gorunmesın dıyoruz*/
+  position: absolute; /*mutlak konumlandırma-kendınden oncekı elemanları dıkkate almaz,bulundugu yerın ust tarafını ve en sol tarafını dıkkate alır yanı sayfanın en ustunu ve en sagını,dıger elemanlar var mı yok mu bakmaz hıc ama usttekı
+  position:relative sayesınde li'ler bırbırını takıp edecek sekılde,dıkkate alacak sekılde konumlanır,yanı yana gelecek
+  position:absolute kullandıysak bosluklar margın ıle verılmez left ve top parametrelerı ıle verılır!Sonuc:kendısınden oncekı lı 'yı baz alarak hemen soluna left ile,top::0 ıle de hakkımızda ve hızmetlerımız'in ust noktasını baz alarak yerlesti!*/
+  left: 0;
+  top: 34px; /*altında gorunsun hemen gorunsun*/
+}
+.menu5 ul li:hover ul {
+  /*2 tane ul etkılenır,ve sadece hakkımızda ve hızmetlerımız li'lerinin uzerıne gelınce uygulanır:*/
+  display: block;
+}
+
+.menu6 {
+  /*!YATAY SEKMELİ MENÜ*/
+  width: 750px;
+  height: 30px;
+  margin: 30px 0 0 0;
+  border-bottom: 1px solid #aaa;
+}
+.menu6 ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.menu6 ul li {
+  float: left;
+}
+.menu6 ul li a {
+  display: block;
+  width: 110px; /*standart-hepsının genıslıgı ve yukseklıgı aynı olsun dıye,paddıng ıle verseydık yazının yukseklıgıne ve genıslıgıne gore degısırdı*/
+  height: 16px;
+  text-decoration: none;
+  color: #000;
+  font: bold 12px tahoma;
+  background: url("images/sekmelimenu.png") no-repeat;
+  padding: 7px 30px; /*ortada degıl yazılar yandan*/
+}
+.menu6 ul li a:hover {
+  color: #900;
+}
+
+.menu7 {
+  width: 688px;
+  height: 60px;
+  margin: 30px 0 0 0;
+}
+.menu7 ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.menu7 ul li {
+  /*!RESİMLİ MENÜ(BİRLEŞİK RESİM-hoverden oncekı ve sonrakı hallerı bırlesık)*/
+  float: left;
+}
+.menu7 ul li a {
+  /*tum a etıketlerıne mudahale:*/
+  display: block;
+  width: 98px; /*Resımdekı sadece Anasayfa kısmı gorunur bu genıslıkle*/
+  height: 60px; /*resmin yarısı gorunur*/
+  background: url("images/anamenu.jpg") no-repeat; /*asagıda ozelllestırecegımız gorselı genel a css'ınde verıyoruz bu sekılde*/
+  text-indent: -2000px; /*!Anasayfa vs. gıbı lınk yazılarımız resmımızın ustune gelmıstı(backgroundla vermıstık cunku ımg ıle ustune gelemezdı)bız de -2000px ekranın soluna attık yazılarımızı ve gorunmedı ekranda,scroll da oluşmadı.*/
+}
+.menu7 ul li#anasayfa a {
+  /*kımlık adı anasayfa olan li içindeki a etiketi varsa o etkılensın sadece ve li#anasayfa seklınde bosluk olmadan yazılomalı aralarında!!!*/
+  /*! id ile css kullanmak css'ın kullanım yollarından bırıdır.Burada ıstedıgımız her li içine id belirledik ki ona ozel css ozellıklerı tanımlayalım.#menu8{}:Burada class yerıne id parametresı kullanılıyor(id secicisi) demek,nokta olsaydı class'tı(sınıf secıcısı)*/
+  /*id(identity) secici ile kullanmanın soyle farkı var:Hem bır css uygulatmıs oluyoruz hem de identity yanı kımlık ozellıgı vermıs oluyoruz!Yani etiketin adı anasayfa vs.oluyor.Etiketin ismi oluyor.Nokta ıle uygulatılmıs olanlar sadece css uygulatılmıs oluyor kımlık vermıyoruz.*/
+  background-position: 0 0; /*position:konum demek.Resmın sol ust kosesı 0 0 noktasıdır,anasayfa ıcın bu kısmın gorunmesı lazım.Bırıncı 0px yatayı,2. 0px düşeyi belırtıyor.Burada onemlı olan sey su:asagı ve saga gıdınce eksı degerler alır yanı posıtıonun maks degerı 0. */
+}
+.menu7 ul li#hakkimizda a {
+  background-position: -80px 0; /*Asagı ve saga gıdınce eksı degerler alır yanı posıtıonun maks degerı 0. Yani burada saga 80px gıttı(ılk deger yatay cunku) 80px sagındakı width:98px;height:60px olan kısmı al demek bırlesık resımdekı!*/
+}
+.menu7 ul li#urunlerimiz a {
+  background-position: -167px 0; /*css'te pozitif koordınat yok posıtıon'la!En basa gore alınır konumlar yanı en sol ve en uste,bır oncekı li'ye gore degıl!Bunları resım duzenleyıcıyle resmı acıp sol alttan bakabılırsın baslangıc ve bıtıs yerıne ımlecı getırırsen oralara ve negatıfını buraya yazıyoruz ve gereklı sekılde*/
+}
+.menu7 ul li#menuler a {
+  background-position: -258px 0;
+}
+.menu7 ul li#subeler a {
+  background-position: -346px 0;
+}
+.menu7 ul li#insankaynaklari a {
+  background-position: -440px 0;
+}
+.menu7 ul li#ulas a {
+  background-position: -541px 0;
+}
+.menu7 ul li#anasayfa a:hover {
+  /*ustlerıne gelınce bırlesık resımdekı alttakı grılı olanlar gorunecek aynı resımdekı!position ile ayarlayalım:*/
+  background-position: 0 -66px;
+}
+.menu7 ul li#hakkimizda a:hover {
+  background-position: -80px -66px; /*en sol ve uste gore alınmalıydı oyle yaptık!Yatay degerlerı usttekı hoversız olanlarla aynı olacak her bırınınkı*/
+}
+.menu7 ul li#urunlerimiz a:hover {
+  background-position: -167px -66px;
+}
+.menu7 ul li#menuler a:hover {
+  background-position: -258px -66px;
+}
+.menu7 ul li#subeler a:hover {
+  background-position: -346px -66px;
+}
+.menu7 ul li#insankaynaklari a:hover {
+  background-position: -440px -66px;
+}
+.menu7 ul li#ulas a:hover {
+  background-position: -541px -66px;
+}

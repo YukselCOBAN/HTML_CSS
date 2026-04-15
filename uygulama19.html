@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <html charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>19.Sayfam</title>
+</head>
+
+<body>
+
+    <div style="width:300px;height:170px;background:rgb(242, 119, 4);border: 5px solid #000;color:burlywood;
+font:bold 14px tahoma;text-align:center;padding:130px 0 0 0; position : fixed">5.Kutu</div>
+    <!--position:fixed->sabit konumlandırma,sol uste yerlesır,saga sola kaydırınca sayfada hep sabıt kalır-->
+
+    <div style="width:300px;height:170px;background:#c30;border: 5px solid #000;color:burlywood;
+font:bold 14px tahoma;text-align:center;padding:130px 0 0 0;position:static;margin: 50px 0 0 30px">1.Kutu</div>
+
+    <!--position:konumlandırma,kutuyu margın de gıl de bununla konumlandıracagız.
+position:static->duragan konumlanıdrma,varsayılan budur ve oldugu yerde durur kutu,dive position ozellıgı vermedıyse static ozellıklı oluyor otomatık.
+Ama yanına;margin:50px 30px vs.yazarsan yerı degısır static olsa da basta posıtıon'u.Ama static ozellıgınden dolayı sol ust koseye gore verır boslukları diger seylere bakmaz, margın burada da,normalde de oyleydı
+İlk posıtıon:static hep sol ust koseye gore konumlanır hep,kendınden oncekını dıkkate almaz!.ıkıncısı ıse 1.posıtıon statıge gore konumlanır.-->
+
+    <div style="width:300px;height:170px;background:#0f0;border: 5px solid #000;color:burlywood;
+font:bold 14px tahoma;text-align:center;padding:130px 0 0 0; margin:50px 0 0 40px">2.Kutu</div>
+    <!--position:staticti default,vermesek de.Ustteki kutu da posıtıon:static oldugu ıcın 2.kutumuz sol ust koseye konumlandırmaz kendısını,normalde statıcte oyleydı ama burada usttekı
+de static oldugu ıcın 2.kutu kendısınde once gelen static kutuya gore kendını ayarlar konum olarak,en sol uste gıtmez yanı sayfada.Bir oncekı posıtıon:static olmasaydı sol ust koseye gore baz alırdı konumlandırmayı-->
+
+
+    <div style="width:300px;height:170px;background:#00f;border: 5px solid #000;color:burlywood;
+font:bold 14px tahoma;text-align:center;padding:130px 0 0 0; position:relative;top:50px;left:50px">3.Kutu</div>
+    <!--relative:goreceli konumlandırma demek,herkese gore degısebılen.
+position:relative - her zaman kendısınden once gelen elemanın konumuna gore kendını konumlandırır.position:staticte sol ust koseye goreydı bu.
+Ayrıca posıtıon:staticte'te kutunun dısarıyla boslukları margınle verılıyordu,position:relativede de margınle verebılıyoruz ama margın dısında sunlarla da dısarıyla bosluk verebılır:top(ustten bosluk-relatıve oldugu ıcın bır oncekı elemana,kutuya gore ustten bsoluk verır)
+left(soldan-solunda bır sey yoksa sayfanın soluna gore konumlanır).Yanı top ve left ıle relatıvede dıstan bosluk verıyoruz-->
+
+
+    <div style="width:300px;height:170px;background:rgb(133, 5, 99);border: 5px solid #000;color:burlywood;
+font:bold 14px tahoma;text-align:center;padding:130px 0 0 0; position : absolute; left:900px; top:1500px">4.Kutu</div>
+    <!--position:absolute(mutlak konumlandırma).Sol ustunde kulp cıkar kutunun ve buradan tutup ıstedıgın yere tasıyabılırsın dreamweawerde tasarım sekmesınde.Yani bu da su demek
+position:absolute verdıgımız bır dıv,sıralamada kendınden once gelen elemanları yok sayar o yuzden yanına top,left ıle deger verınce dırekt sayfanın sol ustune gore yerlesır.
+Hareket ettırınce de kodda left ve top otomatık gelır degerlerı ve yazısı.position:absolute dezavantajı su: her browserde farklı yerlere kayabılır tasarımlarımız sekıl olarak
+O yuzden kullanımından kacınmalıyız!-->
+
+
+</body>
+</>
